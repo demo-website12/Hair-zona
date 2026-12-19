@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hair Zona — парикмахерская в Кирове</title>
+<meta name="description" content="Hair Zona — парикмахерская в Кирове: женские, мужские и детские стрижки, окрашивание, укладки, уход за волосами. ул. Ленина, 184. Ежедневно 10:00–19:00.">
+<meta name="theme-color" content="#fbf8f3">
+<meta property="og:title" content="Hair Zona — парикмахерская в Кирове">
+<meta property="og:description" content="Красота начинается с деталей. ул. Ленина, 184, Киров.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='16' fill='%23ebd3ca'/><text x='16' y='21' font-size='13' text-anchor='middle' font-family='serif' fill='%233b322d'>HZ</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Prata&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HairSalon","name":"Hair Zona","address":{"@type":"PostalAddress","streetAddress":"ул. Ленина, 184","addressLocality":"Киров","addressCountry":"RU"},"openingHours":"Mo-Su 10:00-19:00"}</script>
+<style>
+:root{--milk:#fbf8f3;--cream:#f3ece1;--beige:#e6d9c8;--powder:#ebd3ca;--ink:#3b322d;--mute:#766a61;--acc:#8d6b62;--line:rgba(59,50,45,.14);--serif:'Prata',Georgia,'Times New Roman',serif;--sans:'Jost',system-ui,-apple-system,'Segoe UI',sans-serif;--ease:cubic-bezier(.22,.7,.2,1)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font:300 17px/1.75 var(--sans);color:var(--ink);background:var(--milk);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body.open{overflow:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+ul{list-style:none;padding:0}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.wrap{width:min(1180px,100% - 48px);margin-inline:auto}
+section{padding:clamp(76px,11vw,150px) 0}
+.cream{background:var(--cream)}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.12;letter-spacing:-.01em}
+h2{font-size:clamp(34px,4.6vw,60px)}
+.mute{color:var(--mute)}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:15px 32px;border-radius:99px;font:500 15px/1 var(--sans);letter-spacing:.03em;border:1px solid var(--ink);background:var(--ink);color:var(--milk);cursor:pointer;transition:background .45s var(--ease),color .45s var(--ease),transform .45s var(--ease)}
+.btn:hover{background:transparent;color:var(--ink);transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:var(--milk)}
+.btn.sm{padding:11px 22px;font-size:14px}
+.rv{opacity:0}
+.rv.in{opacity:1;animation:up 1.1s var(--ease) var(--d,0s) backwards}
+.arch.rv.in{animation:wipe 1.6s var(--ease) .1s backwards}
+@keyframes up{from{opacity:0;transform:translateY(30px)}}
+@keyframes wipe{from{clip-path:inset(100% 0 0 0)}to{clip-path:inset(0)}}
+@keyframes kb{to{transform:scale(1.08)}}
+
+/* header */
+header{position:fixed;inset:0 0 auto;z-index:50}
+header::before{content:'';position:absolute;inset:0;z-index:-1;background:rgba(251,248,243,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line);opacity:0;transition:opacity .5s}
+header.s::before{opacity:1}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:88px;transition:height .5s var(--ease)}
+header.s .wrap{height:68px}
+.logo{font:400 26px/1 var(--serif);letter-spacing:.01em;white-space:nowrap}
+header nav ul{display:flex;gap:36px}
+header nav a{position:relative;font-size:15px;padding:6px 0}
+header nav a::after{content:'';position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--ink);transform:scaleX(0);transform-origin:left;transition:transform .45s var(--ease)}
+header nav a:hover::after,header nav a.on::after{transform:scaleX(1)}
+.act{display:flex;align-items:center;gap:6px}
+.burger{display:none;width:44px;height:44px;border:0;background:none;cursor:pointer;place-content:center;gap:7px}
+.burger span{display:block;width:26px;height:1.5px;background:var(--ink);transition:transform .45s var(--ease)}
+body.open .burger span:first-child{transform:translateY(4.25px) rotate(45deg)}
+body.open .burger span:last-child{transform:translateY(-4.25px) rotate(-45deg)}
+
+/* photo slots */
+.ph{position:relative;overflow:hidden;background:linear-gradient(150deg,var(--powder),var(--beige) 65%,var(--cream))}
+.ph::before{content:'HZ';position:absolute;inset:0;display:grid;place-items:center;font:400 clamp(56px,9vw,110px)/1 var(--serif);color:rgba(255,255,255,.6)}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .9s,transform 1.4s var(--ease)}
+.ph img.ok{opacity:1}
+
+/* hero */
+.hero{padding:clamp(124px,14vw,176px) 0 clamp(64px,8vw,110px);background:radial-gradient(55% 50% at 92% 12%,rgba(235,211,202,.75),transparent 70%),radial-gradient(45% 45% at 0 100%,rgba(230,217,200,.8),transparent 70%)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(36px,6vw,96px);align-items:center}
+h1{font-size:clamp(42px,6.2vw,86px);margin-bottom:30px}
+.lead{max-width:470px;color:var(--mute);font-size:clamp(17px,1.5vw,19px);margin-bottom:40px}
+.cta{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:56px}
+.facts{display:flex;flex-wrap:wrap;gap:0 40px;font-size:15px}
+.facts li{padding-left:18px;border-left:1px solid var(--line)}
+.facts li:first-child{padding-left:0;border:0}
+.facts span{display:block;font-size:13px;color:var(--mute)}
+.arch{aspect-ratio:4/5;width:min(100%,520px);justify-self:end;border-radius:50% 50% 28px 28px/40% 40% 28px 28px;box-shadow:0 44px 80px -36px rgba(110,80,65,.4)}
+.arch img.ok{animation:kb 22s ease-in-out infinite alternate}
+
+/* services */
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:28px 48px;flex-wrap:wrap;margin-bottom:clamp(40px,6vw,72px)}
+.head p{max-width:380px}
+.svc{border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.3fr) minmax(0,.8fr);gap:12px 40px;align-items:center;padding:clamp(24px,3vw,38px) 0;border-bottom:1px solid var(--line);transition:background .5s var(--ease),padding .5s var(--ease)}
+.row:hover{background:var(--milk);padding-inline:clamp(16px,2.4vw,32px)}
+.row h3{font-size:clamp(24px,2.7vw,34px)}
+.row p{color:var(--mute);font-size:16px}
+.row small{font-size:14px;color:var(--acc);text-align:right;font-weight:400}
+
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:clamp(160px,20vw,260px);gap:14px}
+.gal figure{position:relative;border-radius:20px;overflow:hidden}
+.gal .ph{position:absolute;inset:0}
+.gal .ph::before{font-size:clamp(32px,5vw,58px)}
+.gal figure:nth-child(3n) .ph{background:linear-gradient(150deg,var(--beige),var(--powder))}
+.gal figure::after{content:'';position:absolute;inset:0;z-index:1;background:linear-gradient(transparent 55%,rgba(45,34,28,.55));opacity:0;transition:opacity .6s}
+.gal figcaption{position:absolute;z-index:2;left:18px;right:18px;bottom:14px;color:#fff;font:400 20px/1.2 var(--serif);opacity:0;transform:translateY(10px);transition:opacity .6s,transform .6s var(--ease)}
+.gal figure:hover::after,.gal figure:hover figcaption{opacity:1;transform:none}
+.gal figure:hover img{transform:scale(1.07)}
+.g1,.g3{grid-row:span 2}.g2,.g6{grid-column:span 2}
+
+/* about */
+.about{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,7vw,110px);align-items:center}
+.ab-img{position:relative;padding-bottom:12%}
+.ab-img .big{aspect-ratio:4/5;border-radius:28px}
+.ab-img .sm{position:absolute;right:-5%;bottom:0;width:44%;aspect-ratio:1;border-radius:50%;border:8px solid var(--cream)}
+.about h2{margin-bottom:26px}
+.about p+p{margin-top:16px}
+.vals{margin-top:38px;border-top:1px solid var(--line)}
+.vals li{display:grid;grid-template-columns:190px 1fr;gap:6px 20px;padding:20px 0;border-bottom:1px solid var(--line)}
+.vals b{font:400 20px/1.3 var(--serif)}
+.vals span{color:var(--mute);font-size:16px}
+
+/* contacts */
+.ct{display:grid;grid-template-columns:.85fr 1.15fr;gap:20px}
+.info{background:#fff;border-radius:28px;padding:clamp(28px,4vw,52px);display:flex;flex-direction:column;gap:26px}
+.info span{display:block;font-size:14px;color:var(--mute)}
+.info b{font:400 clamp(22px,2.3vw,28px)/1.3 var(--serif)}
+#booking{background:var(--cream);border-radius:18px;padding:20px 22px;transition:box-shadow .6s}
+#booking:target{box-shadow:0 0 0 2px var(--acc)}
+#booking p{font-size:15px;color:var(--mute)}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto}
+.map{border-radius:28px;overflow:hidden;min-height:440px;background:var(--beige)}
+.map iframe{display:block;width:100%;height:100%;min-height:440px;border:0;filter:grayscale(.3) sepia(.12)}
+
+/* footer */
+footer{background:var(--beige);padding:clamp(56px,8vw,96px) 0 30px}
+.ft{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:40px}
+.ft .logo{display:block;font-size:clamp(38px,5vw,56px);margin-bottom:14px}
+.ft p{margin-bottom:24px;color:var(--mute);max-width:300px}
+.ft h4{font:500 15px var(--sans);color:var(--mute);margin-bottom:14px}
+.ft ul{display:grid;gap:8px}
+.ft li a{transition:color .3s}.ft li a:hover{color:var(--acc)}
+.cp{margin-top:56px;padding-top:24px;border-top:1px solid rgba(59,50,45,.18);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:14px;color:var(--mute)}
+.cp a:hover{color:var(--ink)}
+
+@media(max-width:900px){
+ .burger{display:grid}
+ header nav{position:fixed;inset:0;z-index:-1;background:var(--milk);display:grid;place-items:center;opacity:0;visibility:hidden;transition:opacity .5s var(--ease),visibility .5s}
+ body.open header nav{opacity:1;visibility:visible}
+ header nav ul{flex-direction:column;align-items:center;gap:20px}
+ header nav a{font:400 34px var(--serif)}
+ .hero-grid,.about,.ct{grid-template-columns:1fr}
+ .arch{justify-self:center}
+ .row{grid-template-columns:1fr}.row small{text-align:left}
+ .gal{grid-template-columns:repeat(2,1fr);grid-auto-rows:44vw}
+ .gal figure{grid-column:auto!important;grid-row:auto!important}
+ .gal .g1,.gal .g8{grid-column:span 2!important}
+ .gal figcaption,.gal figure::after{opacity:1;transform:none}
+ .ab-img{max-width:480px}
+ .ft{grid-template-columns:1fr 1fr}.ft>div:first-child{grid-column:1/-1}
+}
+@media(max-width:560px){
+ body{font-size:16px}
+ .wrap{width:calc(100% - 36px)}
+ .logo{font-size:23px}
+ .btn.sm{padding:10px 16px}
+ .vals li{grid-template-columns:1fr}
+ .cta .btn{flex:1 1 100%}
+ .facts{gap:16px 28px}
+ .ab-img .sm{right:0}
+ .ft{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation:none!important;transition:none!important}
+ html{scroll-behavior:auto}.rv{opacity:1}
+}
+</style>
+<noscript><style>.rv{opacity:1}</style></noscript>
+</head>
+<body>
+
+<header>
+ <div class="wrap">
+  <a class="logo" href="#home" aria-label="Hair Zona — на главную">Hair Zona</a>
+  <nav aria-label="Основная навигация">
+   <ul>
+    <li><a href="#home">Главная</a></li>
+    <li><a href="#services">Услуги</a></li>
+    <li><a href="#gallery">Наши работы</a></li>
+    <li><a href="#about">О нас</a></li>
+    <li><a href="#contacts">Контакты</a></li>
+   </ul>
+  </nav>
+  <div class="act">
+   <a class="btn sm" href="#booking" data-book>Записаться</a>
+   <button class="burger" aria-label="Открыть меню" aria-expanded="false"><span></span><span></span></button>
+  </div>
+ </div>
+</header>
+
+<main>
+<section id="home" class="hero">
+ <div class="wrap hero-grid">
+  <div>
+   <h1 class="rv">Красота начинается с деталей</h1>
+   <p class="lead rv" style="--d:.12s">Парикмахерская Hair Zona в Кирове: профессиональный уход за волосами, точные стрижки и бережное окрашивание в спокойной атмосфере.</p>
+   <div class="cta rv" style="--d:.24s">
+    <a class="btn" href="#services">Наши услуги</a>
+    <a class="btn ghost" href="#booking" data-book>Записаться</a>
+   </div>
+   <ul class="facts rv" style="--d:.36s">
+    <li><span>Адрес</span>ул. Ленина, 184</li>
+    <li><span>График</span>Ежедневно 10:00–19:00</li>
+   </ul>
+  </div>
+  <div class="arch ph rv"><img data-p="hero" alt="Интерьер салона Hair Zona" decoding="async"></div>
+ </div>
+</section>
+
+<section id="services" class="cream">
+ <div class="wrap">
+  <div class="head rv">
+   <h2>Услуги</h2>
+   <p class="mute">Подберём решение под ваш тип волос, черты лица и привычный ритм жизни.</p>
+  </div>
+  <ul class="svc">
+   <li class="row"><h3>Женские стрижки</h3><p>Актуальные формы и чистые линии, которые подчёркивают черты лица и легко укладываются дома.</p><small>Уточняйте стоимость у мастера</small></li>
+   <li class="row"><h3>Мужские стрижки</h3><p>Чёткий силуэт и аккуратная работа с деталями: от классики до современных форм.</p><small>Уточняйте стоимость у мастера</small></li>
+   <li class="row"><h3>Детские стрижки</h3><p>Бережный подход и комфортная обстановка, чтобы визит прошёл спокойно для малыша и родителей.</p><small>Уточняйте стоимость у мастера</small></li>
+   <li class="row"><h3>Окрашивание</h3><p>Подбор оттенка под ваш цвет кожи и внимание к состоянию волос на каждом этапе.</p><small>Уточняйте стоимость у мастера</small></li>
+   <li class="row"><h3>Укладки</h3><p>Повседневные и праздничные укладки, которые держат форму и выглядят естественно.</p><small>Уточняйте стоимость у мастера</small></li>
+   <li class="row"><h3>Уход за волосами</h3><p>Восстановление, питание и блеск: подберём уход, который подойдёт именно вашим волосам.</p><small>Уточняйте стоимость у мастера</small></li>
+  </ul>
+ </div>
+</section>
+
+<section id="gallery">
+ <div class="wrap">
+  <div class="head rv">
+   <h2>Наши работы</h2>
+   <p class="mute">Стрижки, окрашивание и укладки: спокойные формы, живые оттенки, аккуратный финиш.</p>
+  </div>
+  <div class="gal">
+   <figure class="g1 rv"><div class="ph"><img data-p="g1" loading="lazy" alt="Женская стрижка"></div><figcaption>Женская стрижка</figcaption></figure>
+   <figure class="g2 rv" style="--d:.08s"><div class="ph"><img data-p="g2" loading="lazy" alt="Окрашивание волос"></div><figcaption>Окрашивание</figcaption></figure>
+   <figure class="g3 rv" style="--d:.16s"><div class="ph"><img data-p="g3" loading="lazy" alt="Мужская стрижка"></div><figcaption>Мужская стрижка</figcaption></figure>
+   <figure class="g4 rv" style="--d:.08s"><div class="ph"><img data-p="g4" loading="lazy" alt="Укладка"></div><figcaption>Укладка</figcaption></figure>
+   <figure class="g5 rv" style="--d:.16s"><div class="ph"><img data-p="g5" loading="lazy" alt="Уход за волосами"></div><figcaption>Уход за волосами</figcaption></figure>
+   <figure class="g6 rv"><div class="ph"><img data-p="g6" loading="lazy" alt="Причёска"></div><figcaption>Причёска</figcaption></figure>
+   <figure class="g7 rv" style="--d:.08s"><div class="ph"><img data-p="g7" loading="lazy" alt="Стрижка и укладка"></div><figcaption>Стрижка и укладка</figcaption></figure>
+   <figure class="g8 rv" style="--d:.16s"><div class="ph"><img data-p="g8" loading="lazy" alt="Оттенки волос"></div><figcaption>Оттенки</figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<section id="about" class="cream">
+ <div class="wrap about">
+  <div class="ab-img rv">
+   <div class="big ph"><img data-p="about" loading="lazy" alt="Мастер за работой в салоне Hair Zona"></div>
+   <div class="sm ph"><img data-p="about2" loading="lazy" alt="Детали работы мастера"></div>
+  </div>
+  <div class="rv" style="--d:.12s">
+   <h2>Место, где спокойно и красиво</h2>
+   <p>Hair Zona — парикмахерская в Кирове, где к каждому гостю относятся с вниманием. Наши мастера работают профессионально и аккуратно: слушают ваши пожелания, учитывают особенности волос и предлагают решения, которые действительно вам подходят.</p>
+   <p>Мы ценим детали: от точной линии стрижки до тёплой атмосферы в салоне. Вы чувствуете себя комфортно с первой минуты и уходите с уверенностью в своём образе.</p>
+   <ul class="vals">
+    <li><b>Профессионализм</b><span>Мастера, которые работают внимательно и следят за современными техниками.</span></li>
+    <li><b>Внимание к деталям</b><span>Точные линии, продуманные оттенки и аккуратная финальная укладка.</span></li>
+    <li><b>Комфорт</b><span>Спокойная обстановка, где можно расслабиться и отдохнуть.</span></li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<section id="contacts">
+ <div class="wrap">
+  <div class="head rv">
+   <h2>Ждём вас в Hair Zona</h2>
+   <p class="mute">Мы работаем каждый день, без выходных.</p>
+  </div>
+  <div class="ct">
+   <div class="info rv">
+    <div><span>Салон</span><b>Hair Zona</b></div>
+    <div><span>Адрес</span><b>ул. Ленина, 184, Киров</b></div>
+    <div><span>График</span><b>Ежедневно 10:00–19:00</b></div>
+    <div id="booking"><span>Как записаться</span><p>Онлайн-запись и телефон появятся позже. Для записи обратитесь к нам в салоне в часы работы.</p></div>
+    <div class="links">
+     <a class="btn sm" href="https://yandex.ru/maps/?text=Киров,+ул.+Ленина,+184" target="_blank" rel="noopener">Маршрут в Яндекс Картах</a>
+     <a class="btn sm ghost" href="https://www.google.com/maps/search/?api=1&query=Киров,+ул.+Ленина,+184" target="_blank" rel="noopener">Google Maps</a>
+    </div>
+   </div>
+   <div class="map rv" style="--d:.12s">
+    <iframe title="Карта: Hair Zona, ул. Ленина, 184, Киров" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen src="https://maps.google.com/maps?q=Киров,+ул.+Ленина,+184&hl=ru&z=16&output=embed"></iframe>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="ft">
+   <div>
+    <a class="logo" href="#home">Hair Zona</a>
+    <p>Красота начинается с деталей.</p>
+    <a class="btn" href="#booking" data-book>Записаться</a>
+   </div>
+   <div>
+    <h4>Навигация</h4>
+    <ul>
+     <li><a href="#home">Главная</a></li>
+     <li><a href="#services">Услуги</a></li>
+     <li><a href="#gallery">Наши работы</a></li>
+     <li><a href="#about">О нас</a></li>
+     <li><a href="#contacts">Контакты</a></li>
+    </ul>
+   </div>
+   <div>
+    <h4>Адрес и график</h4>
+    <ul>
+     <li>ул. Ленина, 184, Киров</li>
+     <li>Ежедневно 10:00–19:00</li>
+    </ul>
+   </div>
+  </div>
+  <div class="cp"><span>© <span id="y">2026</span> Hair Zona</span><a href="#home">Наверх</a></div>
+ </div>
+</footer>
+
+<script>
+/* ===== Настройки ===== */
+// Ссылка на онлайн-запись. Когда появится подтверждённая — вставьте её сюда, и все кнопки «Записаться» будут вести на неё.
+const BOOKING_URL = '';
+// Фото. Сейчас подставлены стоковые снимки-заглушки: замените адреса на фотографии Hair Zona
+// (например, 'img/hero.jpg'). Если фото не загрузилось, показывается аккуратная заглушка.
+const u = (id, w = 1200) => `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}&q=75`;
+const PHOTOS = {
+  hero: u('1560066984-138dadb4c035', 1000),
+  about: u('1522337360788-8b13dee7a37e', 1000),
+  about2: u('1562322140-8baeececf3df', 600),
+  g1: u('1521590832167-7bcbfaa6381f', 900),
+  g2: u('1595476108010-b4d1f102b1b1', 1200),
+  g3: u('1503951914875-452162b0f3f1', 900),
+  g4: u('1605497788044-5a32c7078486', 800),
+  g5: u('1580618672591-eb180b1a973f', 800),
+  g6: u('1516975080664-ed2fc6a32937', 1200),
+  g7: u('1519699047748-de8e457a634e', 800),
+  g8: u('1492106087820-71f1a00d2b11', 800)
+};
+
+/* ===== Логика ===== */
+const $ = s => document.querySelectorAll(s), body = document.body, hd = document.querySelector('header');
+
+$('img[data-p]').forEach(i => {
+  const s = PHOTOS[i.dataset.p];
+  if (!s) return i.remove();
+  i.onload = () => i.classList.add('ok');
+  i.onerror = () => i.remove();
+  i.src = s;
+});
+
+if (BOOKING_URL) $('[data-book]').forEach(a => { a.href = BOOKING_URL; a.target = '_blank'; a.rel = 'noopener'; });
+
+const onScroll = () => hd.classList.toggle('s', scrollY > 30);
+onScroll(); addEventListener('scroll', onScroll, { passive: true });
+
+const burger = document.querySelector('.burger');
+const toggle = open => { body.classList.toggle('open', open); burger.setAttribute('aria-expanded', open); burger.setAttribute('aria-label', open ? 'Закрыть меню' : 'Открыть меню'); };
+burger.onclick = () => toggle(!body.classList.contains('open'));
+$('header a').forEach(a => a.addEventListener('click', () => toggle(false)));
+addEventListener('keydown', e => e.key === 'Escape' && toggle(false));
+addEventListener('resize', () => innerWidth > 900 && toggle(false));
+
+if ('IntersectionObserver' in window) {
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+  }), { threshold: .12, rootMargin: '0px 0px -6% 0px' });
+  $('.rv').forEach(el => io.observe(el));
+
+  const links = [...$('header nav a')];
+  const so = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(a => a.classList.toggle('on', a.hash === '#' + e.target.id));
+  }), { rootMargin: '-45% 0px -50% 0px' });
+  $('main section[id]').forEach(s => so.observe(s));
+} else {
+  $('.rv').forEach(el => el.classList.add('in'));
+}
+
+document.getElementById('y').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
